@@ -3,10 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Jeet Bhavsar — IT student and aspiring AI developer, building thoughtful websites and practical automation projects.">
+<meta name="description" content="Jeet Bhavsar — IT student and aspiring AI developer, building mobile-friendly websites and simple automations for small businesses.">
 <title>Jeet Bhavsar — Developer Portfolio</title>
 <link rel="stylesheet" href="style.css">
 <script src="script.js" defer></script>
+<style>
+.demo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,4vw,48px);margin-top:32px;padding:clamp(18px,4vw,38px);background:#e9ede4;border:1px solid #c6cfbf;scroll-margin-top:20px}
+.demo h3{font:400 clamp(24px,4vw,38px)/1.1 Georgia,serif;letter-spacing:-.035em}
+.demo-panel{padding:clamp(14px,3vw,24px);background:#fff;border:1px solid var(--line);min-width:0}
+.demo label,.demo-label{display:block;font-size:.875rem;font-weight:700;color:var(--ink)}
+.demo select{width:100%;margin-top:6px;min-height:44px;padding:8px 12px;border:1px solid var(--muted);background:#fff;color:var(--ink);font:inherit}
+.demo select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.demo-label{margin-bottom:6px}
+.demo output{display:block;padding:12px;background:var(--bg);border-inline-start:3px solid var(--accent);overflow-wrap:anywhere}
+@media(max-width:650px){.demo{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:380px){h1{font-size:clamp(42px,13vw,55px)}header.shell{gap:10px}.wordmark{font-size:32px}}
+</style>
+
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -15,14 +28,32 @@
 <section id="home" class="hero shell">
 <div class="eyebrow"><span class="dot"></span> OPEN TO FREELANCE INQUIRIES <span class="index">01 / INTRO</span></div>
 <h1>Hello, I'm<br><em>Jeet Bhavsar.</em></h1>
-<div class="hero-bottom"><p>IT student. Aspiring AI developer.<br>Building clean websites and practical digital solutions, one project at a time.</p><a class="button" href="#work">Explore my work <span>↓</span></a></div>
+<div class="hero-bottom"><p>I build mobile-friendly websites for small businesses, from a clear landing page to a simple inquiry flow.<br><span class="muted">IT student and aspiring AI developer.</span></p><a class="button" href="#work">Explore my work <span>↓</span></a></div>
 </section>
-<section id="work" class="shell section"><div class="eyebrow">02 / SELECTED WORK</div><h2>Things I'm building.</h2><div class="cards">
+<section id="work" class="shell section"><div class="eyebrow">02 / SELECTED WORK</div><h2>Try my work.</h2><div class="cards">
 <article class="card"><div class="art portfolio"><span>jeet.</span><small>DESIGNED TO BE SIMPLE.</small></div><div class="cardbody"><div class="tag">LIVE · PERSONAL PROJECT</div><h3>Developer Portfolio</h3><p>A responsive static website and my first step toward independent development.</p><a href="https://github.com/iamjeeet/developer-portfolio">View source ↗</a></div></article>
-<article class="card"><div class="art gym"><span>IRON<br>DISTRICT.</span><small>FITNESS &amp; STRENGTH</small></div><div class="cardbody"><div class="tag">IN DEVELOPMENT · CONCEPT</div><h3>Iron District</h3><p>A fictional gym website concept exploring membership plans, fitness programs and customer inquiries.</p><span class="muted">Case study coming soon</span></div></article>
-</div></section>
+<article class="card"><div class="art gym"><span>IRON<br>DISTRICT.</span><small>FITNESS &amp; STRENGTH</small></div><div class="cardbody"><div class="tag">IN DEVELOPMENT · CONCEPT</div><h3>Iron District</h3><p>A fictional gym website concept exploring membership plans, fitness programs and customer inquiries.</p><a href="#iron-demo">Try the membership preview ↓</a></div></article>
+</div>
+<div id="iron-demo" class="demo" aria-labelledby="demo-title">
+  <div>
+    <div class="eyebrow">IRON DISTRICT / INTERACTION STUDY</div>
+    <h3 id="demo-title">From choosing a plan to asking for a trial.</h3>
+    <p>Pick a sample membership to see how a gym visitor could start an inquiry without typing it from scratch.</p>
+    <p class="muted" id="demo-note">Fictional concept. No personal details are collected and no message is sent.</p>
+  </div>
+  <div class="demo-panel">
+    <label for="demo-plan">Sample membership</label>
+    <select id="demo-plan" aria-describedby="demo-note" disabled>
+      <option>Monthly</option><option>Quarterly</option><option>Annual</option>
+    </select>
+    <p class="demo-label" id="preview-label">Trial inquiry preview</p>
+    <output for="demo-plan" id="demo-message" aria-labelledby="preview-label" aria-live="polite">Hi, I’m interested in the monthly membership. Could you share the available trial times and confirm the price?</output>
+    <noscript><p class="muted">Enable JavaScript to preview the other plans.</p></noscript>
+  </div>
+</div>
+</section>
 <section id="about" class="shell section split"><div><div class="eyebrow">03 / ABOUT ME</div><h2>Curious by nature.<br><em>Builder by choice.</em></h2></div><div><p>I'm pursuing B.Tech in Information Technology at Silver Oak University. I'm passionate about AI, cloud computing and building digital products that solve real problems.</p><p>I earned an Elite + Silver certificate in NPTEL Cloud Computing, and I'm developing my web and automation skills through hands-on projects.</p><div class="skills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>C / C++</span><span>SQL</span><span>Cloud fundamentals</span><span>Git &amp; GitHub</span></div></div></section>
 <section class="shell section"><div class="eyebrow">04 / SERVICES</div><h2>Let's build something useful.</h2><div class="services"><article><span>01</span><h3>Business websites</h3><p>Simple, mobile-friendly landing pages and portfolios.</p></article><article><span>02</span><h3>Small automation projects</h3><p>Practical scripts for repetitive tasks and data workflows.</p></article><article><span>03</span><h3>Website improvements</h3><p>Clear layouts, responsive design and basic front-end fixes.</p></article></div></section>
-<section id="contact" class="shell section contact"><div class="eyebrow">05 / GET IN TOUCH</div><h2>Have an idea?<br><em>Let's talk.</em></h2><p>I'm open to small freelance projects, collaboration and learning opportunities.</p><a class="button" href="mailto:jeeet.bhavsar@gmail.com">Email me ↗</a><p><a href="https://www.linkedin.com/in/jeet-bhavsar-057538358/">LinkedIn ↗</a> · <a href="https://github.com/iamjeeet">GitHub ↗</a></p></section>
+<section id="contact" class="shell section contact"><div class="eyebrow">05 / GET IN TOUCH</div><h2>Have an idea?<br><em>Let's talk.</em></h2><p>Tell me what your business does and what you want visitors to do next. If you already have a site, send me the link.</p><a class="button" href="mailto:jeeet.bhavsar@gmail.com?subject=Website%20project%20inquiry">Email me about a project ↗</a><p><a href="https://www.linkedin.com/in/jeet-bhavsar-057538358/">LinkedIn ↗</a> · <a href="https://github.com/iamjeeet">GitHub ↗</a></p></section>
 </main><footer class="shell"><span>© <span id="year">2026</span> Jeet Bhavsar</span><a href="#home">Back to top ↑</a></footer>
 </body></html>
